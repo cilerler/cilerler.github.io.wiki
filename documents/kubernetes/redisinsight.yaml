@@ -1,0 +1,54 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: redisinsight
+    tier: devops-tools
+  name: redisinsight
+  namespace: default
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: redisinsight
+  template:
+    metadata:
+      labels:
+        app: redisinsight
+        tier: devops-tools
+    spec:
+      nodeSelector:
+        cloud.google.com/gke-nodepool: default
+      containers:
+      - name: redisinsight
+        image: redislabs/redisinsight:latest
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 8001
+          protocol: TCP
+          name: redisinsight
+        resources:
+          requests:
+            memory: 128Mi
+            cpu: 125m
+          limits:
+            memory: 256Mi
+            cpu: 250m
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: redisinsight
+  namespace: default  
+  labels:
+    app: redisinsight
+    tier: devops-tools
+spec:
+  type: NodePort
+  selector:
+    app: redisinsight
+  ports:
+  - name: redisinsight
+    port: 16379
+    protocol: TCP
+    targetPort: redisinsight

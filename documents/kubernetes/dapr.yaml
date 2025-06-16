@@ -1,0 +1,170 @@
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: statestore
+  namespace: default
+spec:
+  type: state.redis
+  metadata:
+    - name: redisHost
+      value: redis-master.default.svc.cluster.local:6379
+    - name: redisPassword
+      value: ""
+    - name: actorStateStore
+      value: "true"
+---
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: pubsub
+  namespace: default
+spec:
+  type: pubsub.rabbitmq
+  metadata:
+  - name: host
+    value: "amqp://user:user@rabbitmq.default.svc.cluster.local:5672/"
+  - name: consumerID
+    value: "myrepo_dapr_rabbit"
+  - name: durable
+    value: "false"
+  - name: deletedWhenUnused
+    value: "false"
+  - name: autoAck
+    value: "false"
+  - name: deliveryMode
+    value: "2"
+  - name: requeueInFailure
+    value: "true"
+---
+apiVersion: dapr.io/v1alpha1
+kind: Component
+metadata:
+  name: zipkin
+  namespace: default
+spec:
+  type: exporters.zipkin
+  metadata:
+    - name: enabled
+      value: "true"
+    - name: exporterAddress
+      value: "http://zipkin.default.svc.cluster.local:9411/api/v2/spans"
+---
+apiVersion: dapr.io/v1alpha1
+kind: Configuration
+metadata:
+  name: tracing
+  namespace: default
+spec:
+  tracing:
+    enabled: true
+    expandParams: true
+    includeBody: true
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: console1app
+  namespace: default
+  labels:
+    app: console1
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: console1
+  template:
+    metadata:
+      labels:
+        app: console1
+      annotations:
+        dapr.io/enabled: "true"
+        dapr.io/id: "console1app"
+        dapr.io/config: "tracing"
+        dapr.io/log-level: "debug"
+    spec:
+      containers:
+      - name: console1
+        image: consoleapp1:dev
+        imagePullPolicy: IfNotPresent
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  namespace: default
+  name: myactorclient1app
+  labels:
+    app: myactorclient1
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: myactorclient1
+  template:
+    metadata:
+      labels:
+        app: myactorclient1
+      annotations:
+        dapr.io/enabled: "true"
+        dapr.io/id: "myactorclient1app"
+        dapr.io/config: "tracing"
+        dapr.io/log-level: "debug"
+    spec:
+      containers:
+      - name: myactorclient1
+        image: myactorclientapp1:dev
+        imagePullPolicy: IfNotPresent
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  namespace: default
+  name: myactorservice1app
+  labels:
+    app: myactorservice1
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: myactorservice1
+  template:
+    metadata:
+      labels:
+        app: myactorservice1
+      annotations:
+        dapr.io/enabled: "true"
+        dapr.io/id: "myactorservice1app"
+        dapr.io/config: "tracing"
+        dapr.io/log-level: "debug"
+        dapr.io/port: "5000"
+    spec:
+      containers:
+      - name: myactorservice1
+        image: myactorserviceapp1:dev
+        imagePullPolicy: IfNotPresent
+        ports:
+          - containerPort: 5000
+---
+kind: Service
+apiVersion: v1
+metadata:
+  name: myactorservice1app
+  labels:
+    app: myactorservice1
+spec:
+  selector:
+    app: myactorservice1
+  ports:
+    - port: 5000
+---
+apiVersion: networking.k8s.io/v1beta1
+kind: Ingress
+metadata:
+  name: myactorservice1-ingress
+spec:
+  rules:
+  - http:
+      paths:
+      - path: /
+        backend:
+          serviceName: myactorservice1
+          servicePort: 5000

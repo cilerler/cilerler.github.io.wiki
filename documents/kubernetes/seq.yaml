@@ -1,0 +1,64 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: seq
+    tier: dotnet-tools
+  name: seq
+  namespace: default
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: seq
+  template:
+    metadata:
+      labels:
+        app: seq
+        tier: dotnet-tools
+    spec:
+      nodeSelector:
+        cloud.google.com/gke-nodepool: default
+      containers:
+      - name: seq
+        image: datalust/seq:preview
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 80
+          protocol: TCP
+          name: http
+        - containerPort: 5341
+          protocol: TCP
+          name: seq
+        resources:
+          requests:
+            memory: 256Mi
+            cpu: 250m
+          limits:
+            memory: 640Mi
+            cpu: 500m
+        env:
+        - name: ACCEPT_EULA
+          value: "Y"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: seq
+  namespace: default
+  labels:
+    app: seq
+    tier: dotnet-tools
+spec:
+  type: NodePort
+  selector:
+    app: seq
+  ports:
+  - name: http
+    port: 80
+    protocol: TCP
+    targetPort: http
+  - name: seq
+    port: 5341
+    protocol: TCP
+    targetPort: seq

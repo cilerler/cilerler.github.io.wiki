@@ -1,0 +1,73 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: beatpulse
+    tier: dotnet-tools
+  name: beatpulse
+  namespace: default
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: beatpulse
+  template:
+    metadata:
+      labels:
+        app: beatpulse
+        tier: dotnet-tools
+    spec:
+      nodeSelector:
+        cloud.google.com/gke-nodepool: default
+      containers:
+      - name: beatpulse
+        image: xabarilcoding/healthchecksui:latest
+        imagePullPolicy: Always
+        ports:
+        - containerPort: 80
+          protocol: TCP
+          name: http
+        resources:
+          requests:
+            memory: 128Mi
+            cpu: 125m
+          limits:
+            memory: 256Mi
+            cpu: 250m
+        env:
+        - name: HealthChecksUI__EvaluationTimeInSeconds
+          value: "60"
+        - name: HealthChecksUI__MinimumSecondsBetweenFailureNotifications
+          value: "300"
+        - name: HealthChecksUI__HealthChecks__0__Name
+          value: repository
+        - name: HealthChecksUI__HealthChecks__0__Uri
+          value: http://repository-branch-app.default.svc.cluster.local/healthz
+        - name: HealthChecksUI__Webhooks__0__Name
+          value: Slack
+        - name: HealthChecksUI__Webhooks__0__Uri
+          value: https://hooks.slack.com/services/{ID}
+        - name: HealthChecksUI__Webhooks__0__Payload
+          value: '{"text":"[[LIVENESS]] is failing with the error message: [[FAILURE]]  [[DESCRIPTIONS]]","channel":"#devops-alerts","link_names": 1,"username":"DevOps-health-service-bot","icon_emoji":":fire:"}'
+        - name: HealthChecksUI__Webhooks__0__RestoredPayload
+          value: '{"text":"[[LIVENESS]] is recovered. All is up and running","channel":"#devops-alerts","link_names":1,"username":"DevOps-health-service-bot","icon_emoji":":fire_engine:"}'
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: beatpulse
+  namespace: default
+  labels:
+    app: beatpulse
+    tier: dotnet-tools
+    HealthChecks: "true"
+spec:
+  type: NodePort
+  selector:
+    app: beatpulse
+  ports:
+  - name: http
+    port: 80
+    protocol: TCP
+    targetPort: http
+

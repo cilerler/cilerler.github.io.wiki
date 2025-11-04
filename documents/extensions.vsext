@@ -1,0 +1,388 @@
+{
+  "id": "ba21f628-0e49-4cd5-a402-01e8764c774b",
+  "name": "My Visual Studio extensions",
+  "description": "A collection of my Visual Studio extensions",
+  "version": "1.0",
+  "extensions": [
+    {
+      "name": ".ignore",
+      "vsixId": "7ac24965-ea21-4108-9cac-6e46394aaaef"
+    },
+    {
+      "name": ".NET Portability Analyzer",
+      "vsixId": "55d15546-28ca-40dc-af23-dfa503e9c5fe"
+    },
+    {
+      "name": "Add New File",
+      "vsixId": "2E78AA18-E864-4FBB-B8C8-6186FC865DB3"
+    },
+    {
+      "name": "Align Assignments",
+      "vsixId": "AlignAssignments.41858b2d-ff0b-4a43-80b0-f1b2d6084935"
+    },
+    {
+      "name": "Assembly Load Debugger",
+      "vsixId": "34f00824-cb6a-4bc1-a27d-7375239cdd2f"
+    },
+    {
+      "name": "Azure Data Lake and Stream Analytics Tools",
+      "vsixId": "1e906ff5-9da8-4091-a299-5c253c55fdc9"
+    },
+    {
+      "name": "Better Comments",
+      "vsixId": "BetterComments.Omar Rwemi.e985519f-8696-40b7-9400-807054b4ec76"
+    },
+    {
+      "name": "Browser Reload on Save",
+      "vsixId": "2d8aa02a-8810-421f-97b9-86efc573fea3"
+    },
+    {
+      "name": "Browser Sync",
+      "vsixId": "10d9b3af-1338-4c45-bc99-4ec38c3a11fb"
+    },
+    {
+      "name": "Bundler & Minifier",
+      "vsixId": "a0ae318b-4f07-4f71-93cb-f21d3f03c6d3"
+    },
+    {
+      "name": "Clean Solution",
+      "vsixId": "55640f47-34bc-436b-8820-e7f64fbb31fc"
+    },
+    {
+      "name": "Clear MEF Component Cache",
+      "vsixId": "f5028141-9dd0-4ac4-ae6d-0481ae9a940d"
+    },
+    {
+      "name": "Cloud Explorer for VS 2019 Preview",
+      "vsixId": "Microsoft.VisualStudio.CloudExplorer.16.0"
+    },
+    {
+      "name": "Clr Heap Allocation Analyzer",
+      "vsixId": "ClrHeapAllocationAnalyzer..f21077b6-a9d3-4fb6-81a3-b46dfd105fd4"
+    },
+    {
+      "name": "Command Explorer",
+      "vsixId": "1a973c52-a674-48d8-a276-65ddab1ac598"
+    },
+    {
+      "name": "Command Task Runner",
+      "vsixId": "fc1aafb2-321e-41bd-ac37-03b09ea8ef31"
+    },
+    {
+      "name": "Comment Formatter",
+      "vsixId": "531ff7ab-ce59-430a-b93e-1a784a2ca356"
+    },
+    {
+      "name": "Comment Remover",
+      "vsixId": "d7c3f904-cc5a-4d47-aa25-81fb7c36df89"
+    },
+    {
+      "name": "Copy As Html",
+      "vsixId": "CopyAsHtml.42374550-426a-400e-96f9-237682e8dea6"
+    },
+    {
+      "name": "CSS AutoPrefixer",
+      "vsixId": "7df8a985-0e26-4aab-95fc-f48ee61b086a"
+    },
+    {
+      "name": "CSS Sorter",
+      "vsixId": "87534672-5a41-4ea1-a145-17f1a8f5502a"
+    },
+    {
+      "name": "CSS Tools 2019",
+      "vsixId": "1c63270f-485d-4810-99b8-e9d9de82610c"
+    },
+    {
+      "name": "DocPreview",
+      "vsixId": "7671c1a9-8269-44eb-9b9a-bd8bec0af629"
+    },
+    {
+      "name": "Double-Click Maximize",
+      "vsixId": "DoubleClickMaximize.050825c2-33a4-4b7d-b3af-bd46bd99a265"
+    },
+    {
+      "name": "Dummy Text Generator",
+      "vsixId": "0007e9e3-b11a-4d10-8565-9c6ce2ccc286"
+    },
+    {
+      "name": "Editor Enhancements",
+      "vsixId": "a3112f81-e423-4f88-9f2c-e089a309e48e"
+    },
+    {
+      "name": "EditorConfig Language Service",
+      "vsixId": "1209461d-57f8-46a4-814a-dbe5fecef941"
+    },
+    {
+      "name": "EF Core Power Tools",
+      "vsixId": "f4c4712c-ceae-4803-8e52-0e2049d5de9f"
+    },
+    {
+      "name": "Error Catcher II",
+      "vsixId": "376e6cdc-893d-4ae7-ad93-325575c35301"
+    },
+    {
+      "name": "Extension Manager 2019",
+      "vsixId": "4a196712-2c3f-4730-ad1d-e7cda4185eb2"
+    },
+    {
+      "name": "File Differ",
+      "vsixId": "ea5c68d6-cdae-4e79-bd46-2a39e95bb256"
+    },
+    {
+      "name": "File Icons",
+      "vsixId": "3a7b4930-a5fb-46ec-a9b8-9610c8f953b8"
+    },
+    {
+      "name": "File Nesting",
+      "vsixId": "6c799bc4-0d4c-4172-98bc-5d464b612dca"
+    },
+    {
+      "name": "Fix Mixed Tabs",
+      "vsixId": "FixMixedTabs.9f1d3050-b986-4b10-ae36-97c6efc5e968"
+    },
+    {
+      "name": "GitHub Extension for Visual Studio",
+      "vsixId": "c3d3dc68-c977-411f-b3e8-03b0dccf7dfc"
+    },
+    {
+      "name": "Glyphfriend 2019",
+      "vsixId": "Glyphfriend.VS2019.RionWilliams.da26054d-2c11-4d71-87c2-a4fa188a09c2"
+    },
+    {
+      "name": "Grunt Snippet Pack",
+      "vsixId": "09fdacb9-6989-453c-9504-6dd52cb46313"
+    },
+    {
+      "name": "Gulp Snippet Pack",
+      "vsixId": "17c6719c-d92f-4bdb-a145-ea2d6dd70900"
+    },
+    {
+      "name": "HTML Snippet Pack",
+      "vsixId": "7f30a50b-8211-40cf-b881-bd1eb2866478"
+    },
+    {
+      "name": "HTML Tools 2019",
+      "vsixId": "8682fae0-2ce9-49ea-93b5-edc92c118e2a"
+    },
+    {
+      "name": "Image Optimizer",
+      "vsixId": "bf95754f-93d3-42ff-bfe3-e05d23188b08"
+    },
+    {
+      "name": "Image Sprites",
+      "vsixId": "cd92c0c6-2c32-49a3-83ca-0dc767c7d78e"
+    },
+    {
+      "name": "Insert Guid",
+      "vsixId": "9def4441-acfd-4dd6-bffd-4531a57dee37"
+    },
+    {
+      "name": "Jasmine Snippet Pack",
+      "vsixId": "4b57f448-ba2e-4404-a0f7-ab1fac14daba"
+    },
+    {
+      "name": "JavaScript Prettier",
+      "vsixId": "J1da7ad9e-85b3-4a0c-8e45-b2ae59a575a7"
+    },
+    {
+      "name": "JavaScript Snippet Pack",
+      "vsixId": "2a20580c-7be4-4440-bcd6-8dcf5aa2004e"
+    },
+    {
+      "name": "JavaScript Transpiler",
+      "vsixId": "d6330ef4-ab82-4ab1-9828-4e43639e7521"
+    },
+    {
+      "name": "Learn the Shortcut",
+      "vsixId": "9da28329-f9d5-4f18-91c3-d3285b103d1a"
+    },
+    {
+      "name": "LESS Compiler",
+      "vsixId": "d32c5250-fa82-4da6-9732-5518fabebfef"
+    },
+    {
+      "name": "Live Share",
+      "vsixId": "Microsoft.VisualStudio.LiveShare"
+    },
+    {
+      "name": "Markdown Editor",
+      "vsixId": "9ca64947-e9ca-4543-bfb8-6cce9be19fd6"
+    },
+    {
+      "name": "Match Margin",
+      "vsixId": "MatchMargin.d85a25b5-f7b3-46a9-997e-a2d669dc2c93"
+    },
+    {
+      "name": "Microsoft Visual Studio Installer Projects",
+      "vsixId": "VSInstallerProjects"
+    },
+    {
+      "name": "Middle Click Scroll",
+      "vsixId": "MiddleClickScroll.263a3239-a004-40e6-b790-4fd371832c85"
+    },
+    {
+      "name": "ML.NET Model Builder 2019",
+      "vsixId": "FE96D051-645F-4309-AE99-107A776B0DA2"
+    },
+    {
+      "name": "Node Executor",
+      "vsixId": "8c9a390f-5137-4f1d-b401-5cd079e6faa9"
+    },
+    {
+      "name": "NPM Task Runner",
+      "vsixId": "d7f89ba3-815c-4feb-89b9-68d1654e2138"
+    },
+    {
+      "name": "OData Connected Service",
+      "vsixId": "ODataConnectedService.e30335d6-f9c7-4d08-b66a-f011f3f18477"
+    },
+    {
+      "name": "Open Command Line (32-bit)",
+      "vsixId": "f4ab1e64-5d35-4f06-bad9-bf414f4b3bbb"
+    },
+    {
+      "name": "Open in Visual Studio Code",
+      "vsixId": "e99dde0e-e023-410d-bc5d-3f76db71e3f0"
+    },
+    {
+      "name": "Package Installer",
+      "vsixId": "fdd64809-376e-4542-92ce-808a8df06bcc"
+    },
+    {
+      "name": "Package Load Explorer",
+      "vsixId": "AutoLoadPackageManager.d28343a5-6123-475e-9f5d-63705c8e166e"
+    },
+    {
+      "name": "Package Security Alerts",
+      "vsixId": "1fd37423-142f-4267-8221-93163d573b90"
+    },
+    {
+      "name": "Peek Help",
+      "vsixId": "PeekHelp.51f43c96-8220-43bf-a922-390a361e7640"
+    },
+    {
+      "name": "Power Commands for Visual Studio",
+      "vsixId": "PowerCommands.3ecdd89b-f985-483d-8c94-be37de4dc083"
+    },
+    {
+      "name": "Pretty Paste",
+      "vsixId": "PasteR..5f7b47b4-c3d1-4252-bc32-ed92bbb93a8d"
+    },
+    {
+      "name": "Productivity Power Tools 2017/2019",
+      "vsixId": "ProductivityPowerPack.0d5b9d71-e118-46de-a20c-555176e53900"
+    },
+    {
+      "name": "Progress Telerik UI for ASP.NET AJAX Extension",
+      "vsixId": "057d8865-d4bb-46e8-b71e-e24fed08f4b9"
+    },
+    {
+      "name": "Progress Telerik UI for ASP.NET Core Extension",
+      "vsixId": "4a315461-2fe5-455d-9666-6d00217be224"
+    },
+    {
+      "name": "Progress Telerik UI for ASP.NET MVC Extension",
+      "vsixId": "ffaa2f1b-f595-4b73-88f8-08003a3ba985"
+    },
+    {
+      "name": "Progress Telerik UI for Blazor Extension",
+      "vsixId": "69430e68-7a5d-4f6a-a3e4-1b2efec76d2d"
+    },
+    {
+      "name": "Progress Telerik UI for WinForms Extension",
+      "vsixId": "6d4bd4ea-594d-4ddc-bca8-512b6d3c7fa1"
+    },
+    {
+      "name": "Progress Telerik UI for WPF Extension",
+      "vsixId": "4e80fba9-6e50-49c2-b929-d1b3ef152ab2"
+    },
+    {
+      "name": "Progress Telerik UI for Xamarin Extension",
+      "vsixId": "d86d4733-45d9-4285-9a08-d7a6e737cd22"
+    },
+    {
+      "name": "Quick Launch Tasks",
+      "vsixId": "QuickLaunchTasks"
+    },
+    {
+      "name": "Redgate SQL Change Automation",
+      "vsixId": "ReadyRoll.Redgate.C6DA5CFB-AF31-4107-8E82-522EE0B39886"
+    },
+    {
+      "name": "ResXManager",
+      "vsixId": "43b35fe0-1f30-48de-887a-68256474202a"
+    },
+    {
+      "name": "Serilog Analyzer",
+      "vsixId": "SerilogAnalyzer..811c872b-87a2-4144-a04f-c097d50929d2"
+    },
+    {
+      "name": "Shrink Empty Lines",
+      "vsixId": "SyntacticLineCompression.4452fb8f-b348-49eb-9499-76669d3f9c75"
+    },
+    {
+      "name": "SlowCheetah",
+      "vsixId": "9eb9f150-fcc9-4db8-9e97-6aef2011017c"
+    },
+    {
+      "name": "SmartPaster2019",
+      "vsixId": "233fade6-f9e1-4a0d-8784-089004c574fc"
+    },
+    {
+      "name": "Solution Error Visualizer",
+      "vsixId": "SolutionErrorVisualizer.a392f96b-6b33-4b53-b4bb-3376a05f986c"
+    },
+    {
+      "name": "SVG Viewer",
+      "vsixId": "SvgViewer.7a08d0d4-985c-4415-93d5-ddd9135d8f4f"
+    },
+    {
+      "name": "Syntax Highlighting Pack",
+      "vsixId": "4773ce75-6f30-4269-9557-1f7c30a47be2"
+    },
+    {
+      "name": "Time Stamp Margin",
+      "vsixId": "TimeStampMargin.255e8b14-4a53-4eb7-89a7-7ab741c1f612"
+    },
+    {
+      "name": "Trailing Whitespace Visualizer",
+      "vsixId": "4c1a78e6-e7b8-4aa9-8812-4836e051ff6d"
+    },
+    {
+      "name": "TypeScript Definition Generator",
+      "vsixId": "cad7b20b-4b83-4ca6-bf24-ca36a494241c"
+    },
+    {
+      "name": "Visual Studio IntelliCode",
+      "vsixId": "IntelliCode.VSIX.598224b2-b987-401b-8509-f568d0c0b946"
+    },
+    {
+      "name": "WakaTime",
+      "vsixId": "52d9c3ff-c893-408e-95e4-d7484ec7fa47"
+    },
+    {
+      "name": "Web Accessibility Checker",
+      "vsixId": "25a79d25-0fff-4748-afaa-3a67ed116bc9"
+    },
+    {
+      "name": "Web Compiler",
+      "vsixId": "148ffa77-d70a-407f-892b-9ee542346862"
+    },
+    {
+      "name": "Web Essentials 2019",
+      "vsixId": "509fc133-d9a6-4cf7-a558-e00fd11e0f9f"
+    },
+    {
+      "name": "Web Live Preview (Preview)",
+      "vsixId": "Microsoft.WebTools.BrowserLink.WebLivePreview"
+    },
+    {
+      "name": "WebPack Task Runner",
+      "vsixId": "471a020e-77f5-4c77-8ff0-59e08b6c5ba3"
+    },
+    {
+      "name": "ZenCoding",
+      "vsixId": "9514d70e-a7b1-4876-847d-b0d2ad0962bf"
+    }
+  ]
+}

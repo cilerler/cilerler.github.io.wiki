@@ -84,3 +84,23 @@ In the previous table, the `LogLevel` is listed from lowest to highest severity.
 
 
 
+## UPDLOCK, ROWLOCK, and READPAST Explained
+
+These are SQL Server **table hints** (locking hints) that control how locks are acquired and what rows are considered during a query.
+
+**UPDLOCK** acquires update locks instead of shared locks when reading data. This prevents other transactions from modifying the rows you've read until your transaction completes. It's commonly used in "select then update" patterns to prevent deadlocks and lost updates, you're essentially saying "I'm reading this now, but I plan to update it soon, so don't let anyone else grab it."
+
+**ROWLOCK** forces the query to acquire row-level locks rather than escalating to page or table locks. This improves concurrency when you're only touching a few rows, since other transactions can still work on different rows in the same table.
+
+**READPAST** tells the query to skip any rows that are currently locked by other transactions, rather than waiting for those locks to be released. This is particularly useful for queue-processing scenarios where multiple workers are pulling from the same table, each worker grabs the next available unlocked row.
+
+A classic queue-processing pattern combines all three:
+
+```sql
+SELECT TOP 1 @Id = Id
+FROM MessageQueue WITH (UPDLOCK, ROWLOCK, READPAST)
+WHERE Status = 'Pending'
+ORDER BY CreatedAt;
+```
+
+This grabs one pending row, locks only that row for update, and skips any rows another process is already working on.

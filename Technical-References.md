@@ -17,6 +17,15 @@ The following table lists the LogLevel values, the convenience `Log{LogLevel}` e
 
 In the previous table, the `LogLevel` is listed from lowest to highest severity.
 
+## OpenTelemetry ActivityKinds
+
+| Kind | Use When |
+|------|----------|
+| `Client` | Making outbound call to external system (DB, HTTP, gRPC) |
+| `Server` | Handling incoming request |
+| `Producer` | Sending message to queue |
+| `Consumer` | Receiving message from queue |
+| `Internal` | In-process operation, no external call |
 
 ## Software Test Classifications
 

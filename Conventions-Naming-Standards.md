@@ -29,6 +29,11 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
 | URL Private K8S        | https://descriptor.project.environment.svc.cluster.internal |       |
 
 
+## Optionated Test Project Naming Convention
+
+```
+{Project}.{TestType}.Tests
+```
 
 ## Opinionated Default Repository Naming Convention
 
@@ -131,12 +136,25 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
           - ...
       /production
         /...
-/test
-  - Test.http                               // HTTP request test file for REST API testing
-  /Company.Project.Host.Tests
-    - Company.Project.Host.Tests.csproj     // Test project
-  /Company.Project.Domain.Tests
-    - Company.Project.Domain.Tests.csproj   // Test project
+/tests
+  - Test.http                                           // HTTP request test file for REST API testing
+  /Company.Project.Domain.Integration.Tests
+    - Company.Project.Domain.Integration.Tests.csproj
+    - EnterpriseServiceTests.cs
+  /Company.Project.Domain.Unit.Tests
+    - Company.Project.Domain.Unit.Tests.csproj
+    - EnterpriseServiceTests.cs    
+  /Company.Project.Host.E2E.Tests
+    - Company.Project.Host.E2E.Tests.csproj
+    - HealthCheckTests.cs
+  /Company.Project.Host.Integration.Tests
+    - Company.Project.Host.Integration.Tests.csproj
+    - HealthCheckTests.cs
+  /Company.Project.Host.Unit.Tests
+    - Company.Project.Host.Unit.Tests.csproj
+    - HealthCheckTests.cs
+  /Company.Project.Tests.Common                         // Shared test utilities, fixtures, mocks
+    - Company.Project.Tests.Common.csproj
   /...
 .dockerignore                               // Docker ignore file
 .editorconfig                               // Editor configuration file

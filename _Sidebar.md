@@ -15,4 +15,5 @@
 - [[Resources]]
 - [[DevBox Setup]]
 - [[Applied Software Basics]]
+- [Tech-Stack](https://cengiz.dev)
 - [[Home]]

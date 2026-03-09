@@ -15,6 +15,9 @@
 ### Makers Schedule
 [![](../wiki/images/manager-time--vs--maker-time.png)](http://www.paulgraham.com/makersschedule.html)
 
+### The Hidden Cost of a 5-Minute Meeting
+[![](../wiki/images/a-5-minute-meeting.jpg)](https://en.wikipedia.org/wiki/Flow_(psychology))
+
 ### The Cost of Being Late
 [![](../wiki/images/being-late.png)](https://sketchplanations.com/the-cost-of-being-late)
 

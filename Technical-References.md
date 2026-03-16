@@ -21,10 +21,10 @@ In the previous table, the `LogLevel` is listed from lowest to highest severity.
 
 | Kind | Use When |
 |------|----------|
-| `Client` | Making outbound call to external system (DB, HTTP, gRPC) |
-| `Server` | Handling incoming request |
-| `Producer` | Sending message to queue |
-| `Consumer` | Receiving message from queue |
+| `Client` | Making a synchronous outbound call to an external system (DB, HTTP, gRPC) |
+| `Server` | Handling an incoming synchronous request |
+| `Producer` | Initiating an asynchronous request — sending a message to a queue, pub/sub topic, or event bus |
+| `Consumer` | Processing a message received asynchronously from a queue, pub/sub topic, or event bus |
 | `Internal` | In-process operation, no external call |
 
 ## Software Test Classifications

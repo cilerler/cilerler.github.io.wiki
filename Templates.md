@@ -19,16 +19,6 @@
 | [Brag Document](../wiki/Templates-(BD))                          | Self-assessment          | Before reviews or promo cycles                                     | Manager, self                | Individual Contributor           | Manager                           |
 | [Performance Improvement Plan](../wiki/Templates-(PIP))          | Performance correction   | When an employee's performance needs formal guidance               | Individual Contributor, HR   | Manager, HR                      | HR, Department Head               |
 
-## Business Model Canvas
-
-<sub>[![](../wiki/images/business_model_canvas_poster.png)](../wiki/images/business_model_canvas_poster.png)</sub>
-
-
-## Project Canvas
-
-<sub>[![](../wiki/images/project-canvas.png)](../wiki/images/project-canvas.png)</sub>
-
-
 ## Idea Napkin
 
 [![](../wiki/images/Idea-Napkin.png)](../wiki/images/Idea-Napkin.png)
@@ -41,6 +31,15 @@
 [![](../wiki/images/Insight-Canvas.png)](../wiki/images/Insight-Canvas.png)
 
 <sub>Nono Weinzierl Product Expert – UX & Research @ Orbit http://www.orbitdigital.de/</sub>
+
+## Business Model Canvas
+
+<sub>[![](../wiki/images/business_model_canvas_poster.png)](../wiki/images/business_model_canvas_poster.png)</sub>
+
+
+## Project Canvas
+
+<sub>[![](../wiki/images/project-canvas.png)](../wiki/images/project-canvas.png)</sub>
 
 
 ## Product Storyboard

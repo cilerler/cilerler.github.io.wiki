@@ -86,7 +86,7 @@ Use this template to script clear, structured tutorial videos with defined goals
 <sub>[![](../wiki/images/TechSmith-Tutorial_Video_Script_Template.png)](../wiki/images/TechSmith-Tutorial_Video_Script_Template.png)</sub>
 
 
-## LICENSE
+## Proprietary Internal Software License Notice
 
 © MyCompany. All rights reserved.
 
@@ -102,3 +102,21 @@ By accessing, copying, or using the Software, you acknowledge and agree that:
 
 **DISCLAIMER OF WARRANTY:**
 THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL MYCOMPANY BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY.
+
+## Proprietary Software License Notice
+
+© 2026 MyCompany All rights reserved.
+
+This software, including all source code and related documentation (the "Software"), is the proprietary and confidential information of MyCompany
+
+**TERMS OF USE:**
+Access to and use of this Software is strictly limited to authorized employees, contractors, and licensees of MyCompany. Use is governed by your specific **Employment Agreement**, **Contractor Agreement**, **License Agreement**, and/or **Non-Disclosure Agreement (NDA)** with MyCompany.
+
+**INTELLECTUAL PROPERTY:**
+All rights, title, and interest in and to the Software are the exclusive property of MyCompany. Unauthorized copying, distribution, or use is prohibited and may result in civil and criminal penalties.
+
+**RESTRICTIONS:**
+You shall not attempt to reverse engineer, decompile, or otherwise discover the source code structure of the Software.
+
+**DISCLAIMER & LIMITATION OF LIABILITY:**
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY. IN NO EVENT SHALL MYCOMPANY BE LIABLE FOR DAMAGES EXCEEDING THE TOTAL FEES PAID BY YOU FOR THE SOFTWARE. THIS AGREEMENT IS GOVERNED BY THE LAWS OF THE STATE OF FLORIDA.

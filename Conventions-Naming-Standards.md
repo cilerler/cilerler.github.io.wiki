@@ -45,14 +45,14 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
 **dev-toolkit**
 : Local development toolkit including environment setup, scripts, and supporting resources.
 
-**api**
-: Core backend services and web API.
+**host**
+: Core backend handling API endpoints, background event processing, migrations, and scheduled tasks.
 
 **portal**
 : User-facing web app for managing accounts and services.
 
-**events-consumer**
-: Processes background events and tasks.
+**gateway**
+: Reverse proxy handling TLS termination, traffic routing, and webhook ingestion.
 
 **e2e**
 : Automated end-to-end tests covering critical product workflows across frontend and backend components.

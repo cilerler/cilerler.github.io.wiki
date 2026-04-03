@@ -1,3 +1,11 @@
+## DORA Core Model
+
+The DORA (DevOps Research and Assessment) framework identifies the capabilities that drive software delivery performance and organizational outcomes.
+
+[![DORA Core Model](../wiki/images/dora-core-v2.1.0-detail.png)](https://dora.dev/research)
+
+---
+
 ## Scrum Ceremonies & Realistic Available Developer Time
 
 A standard two-week sprint provides 80 working hours per developer. However, several fixed time commitments must be deducted to calculate realistic availability:

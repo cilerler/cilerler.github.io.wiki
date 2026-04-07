@@ -134,7 +134,39 @@ Impact spans across the company and sometimes industry.
 - [layoffs.fyi](https://layoffs.fyi/)
 - [trueup.io](https://trueup.io/layoffs)
 
-## Personality Tests
+## Self-Assessment Frameworks
+
+### DISC (Behavioral Styles)
+
+A behavioral model built on two axes: **task vs. people focus** and **fast vs. measured pace**. Useful for adapting communication and reducing team friction — not a personality classifier.
+
+
+|                  | **Task-focused**          | **People-focused**     |
+| ---------------- | ------------------------- | ---------------------- |
+| **Fast-paced**   | **D** — Dominance         | **I** — Influence      |
+| **Measured**     | **C** — Conscientiousness | **S** — Steadiness     |
+
+
+| Style | Motivated by              | Strengths                              | Fears                          | Talk to them by…                                  | Under stress becomes…              |
+| ----- | ------------------------- | -------------------------------------- | ------------------------------ | ------------------------------------------------- | ---------------------------------- |
+| **D** | Winning, control, results | Decisive, direct, bold, problem-solver | Loss of control, being used    | Being brief; lead with the *what* and the outcome | Blunt, impatient, autocratic       |
+| **I** | Recognition, approval     | Enthusiastic, persuasive, optimistic   | Rejection, being ignored       | Allowing talk-time; matching energy; using stories | Disorganized, emotional, scattered |
+| **S** | Stability, harmony        | Patient, loyal, supportive, calm       | Sudden change, conflict        | Being warm; giving reassurance; avoiding pressure | Passive, avoidant, quietly resistant |
+| **C** | Accuracy, quality         | Analytical, precise, systematic        | Criticism, being wrong         | Providing data, specs, written detail; logical proof | Nitpicky, withdrawn, perfectionist |
+
+
+### MBTI (Cognitive Preferences)
+Myers-Briggs describes how people perceive and decide, useful for understanding work preferences, not performance.
+
+- **E/I** — Extraversion vs. Introversion (energy source)
+- **S/N** — Sensing vs. Intuition (information intake)
+- **T/F** — Thinking vs. Feeling (decision-making)
+- **J/P** — Judging vs. Perceiving (lifestyle approach)
+
+> [!NOTE]
+> MBTI is popular but has **limited scientific validity** for hiring or performance prediction. Use it as a conversation starter, not a classification tool.
+
+### Tools
 
 - [16personalities](https://www.16personalities.com/)
 - [truity](https://www.truity.com/)

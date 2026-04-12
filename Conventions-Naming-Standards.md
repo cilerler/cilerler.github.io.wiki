@@ -222,58 +222,88 @@ Company.Solution.sln                        // Visual Studio solution file
       - NavMenu.razor                       // Navigation menu component
       - _Imports.razor                      // Import statements for the application
 
-    /Modules
-      /Common
-        /Models
-        - CommonModel1.cs                   // Shared DTOs or models for different modules
-        - CommonModel2.cs
-        - ...
-        /Abstractions
-        - CommonInterface1.cs               // Shared interfaces or common abstractions
-        - CommonEnum1.cs                    // Common enums shared across modules
-        - ...
-        /Extensions
-        - CommonExtensions1.cs              // Common extension methods for models, services, or utilities
-        - ...
+    /Abstractions                              // App-wide shared contracts (cross-module)
+      /Events
+      /Interfaces
+      /Models                                  // Enums, value objects, shared DTOs
+      /Requests
+      /Responses
+    /Exceptions                                // App-wide base exceptions
+    /Extensions
+      - StartupExtensions.cs                   // Registers all modules
+    /Observability
+      /Grafana                                 // Platform overview dashboard
+        - dashboard.json
 
+    /Modules
       /Module1
-        - Api.cs                            // API Controller (exposes the service via HTTP)
-        - Service.cs                        // Business logic/service implementation
-        - Settings.cs                       // Module-specific configuration/settings (binds to appsettings)
-        - Models.cs                         // Module-specific DTOs or request/response models
-        - Abstractions.cs                   // Module-specific interfaces, enums, or abstract classes        
-        - Worker.cs                         // Background task or worker logic for long-running processes
-        - StartupExtensions.cs              // Module-specific startup configuration or service registration
-        - Extensions.cs                     // Extension methods for the service or models within the module
-        - Factory.cs                        // Factory class for creating instances of the service or models
-        /Component1
-          - Api.cs
-          - Service.cs
-          - Settings.cs
-          - Models.cs
-          - Abstractions.cs
-          - Worker.cs
-          - StartupExtensions.cs
-          - Extensions.cs
-          - Factory.cs
+        /Abstractions                          // Module's public contract (cross-module)
+          /Events
+          /Interfaces
+          /Models
+          /Requests
+          /Responses
+        /Exceptions                            // Module-level base exceptions
+        /Extensions
+          - StartupExtensions.cs               // Registers all components in this module
+        /Observability
+          /Grafana                             // Module-level domain health dashboard
+            - dashboard.json
+        - Constants.cs                         // Module-wide constants
+
+        /Component1                            // Always required (even single-component modules)
+          /Abstractions                        // Component's public contract (cross-component)
+            /Events
+            /Interfaces
+            /Models
+            /Requests
+            /Responses
+          /Exceptions                          // Component-level base exceptions
+          /Extensions
+            - StartupExtensions.cs             // Registers all services in this component
+          /Observability
+            /Grafana                           // Component-level aggregated dashboard
+              - dashboard.json
+          - Constants.cs                       // Component-wide constants
+
+          /Service1                            // Full service structure
+            /Abstractions                      // Public contract (cross-service)
+              /Events                          // Domain events
+              /Interfaces                      // Public interfaces (when externally consumed)
+              /Models                          // Enums, value objects, shared DTOs
+              /Requests                        // Request DTOs
+              /Responses                       // Response DTOs
+            /Api                               // HTTP endpoints (optional)
+              - Api.cs                         // Route group definition
+              - {Verb}Endpoint.cs              // One file per endpoint
+            /Clients                           // External HTTP API wrappers
+            /Configuration                     // Settings and config binding
+              - Settings.cs
+            /Contracts                         // Internal interfaces (DI/testing)
+              - I{ServiceName}.cs              // Default: internal
+            /Exceptions                        // Service-specific exceptions
+            /Extensions                        // DI registration, model extensions
+              - StartupExtensions.cs
+            /Internals                         // Internal helper implementations
+            /Mappers                           // Object mapping between types
+            /Models                            // Internal entities/domain objects
+            /Observability                     // Dashboards and diagnostics
+              /Grafana                         // Per-service dashboard
+                - dashboard.json
+            /Validators                        // Custom validation attributes
+            - Constants.cs                     // Service constants + Metrics nested class
+            - Service.cs                       // Core business logic
+            - Worker.cs                        // Background service lifecycle (optional)
+            - HealthCheck.cs                   // Health monitoring (optional)
+
+          /Service2
+            /...
+
         /Component2
-          - Api.cs
-          - Service.cs
-          - Settings.cs
-          - Models.cs
-          - Abstractions.cs
-          - Worker.cs
-          - StartupExtensions.cs
-          - Extensions.cs
-          - Factory.cs
-        /...
-          - ...
+          /...
+
       /Module2
-        - ...
-        /Component1
-          - ...
         /...
-          - ...
 ```
 </details>
 

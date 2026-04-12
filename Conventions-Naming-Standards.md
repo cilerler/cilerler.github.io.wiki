@@ -137,7 +137,10 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
       /production
         /...
 /tests
-  - Test.http                                           // HTTP request test file for REST API testing
+  - App.http                                            // Cross-module HTTP request tests
+  - {ModuleName}.http                                   // Cross-component tests within a module
+  - {ComponentName}.http                                // Cross-service tests within a component
+  - {ServiceName}.http                                  // Tests for one service's API endpoints
   /Company.Project.Domain.Integration.Tests
     - Company.Project.Domain.Integration.Tests.csproj
     - EnterpriseServiceTests.cs
@@ -274,11 +277,11 @@ Company.Solution.sln                        // Visual Studio solution file
               /Requests                        // Request DTOs
               /Responses                       // Response DTOs
             /Api                               // HTTP endpoints (optional)
-              - Api.cs                         // Route group definition
+              - {ServiceName}Api.cs             // Route group definition
               - {Verb}Endpoint.cs              // One file per endpoint
             /Clients                           // External HTTP API wrappers
             /Configuration                     // Settings and config binding
-              - Settings.cs
+              - {ServiceName}Settings.cs
             /Contracts                         // Internal interfaces (DI/testing)
               - I{ServiceName}.cs              // Default: internal
             /Exceptions                        // Service-specific exceptions
@@ -290,11 +293,16 @@ Company.Solution.sln                        // Visual Studio solution file
             /Observability                     // Dashboards and diagnostics
               /Grafana                         // Per-service dashboard
                 - dashboard.json
+            /Resources                         // Embedded resource files — optional (SQL, templates, etc.)
+              /SQL
+                - {Name}.sql
+                - ResourceLoader.cs            // Lazy loader for embedded resources
+                - Constants.cs                 // Resource file name constants
             /Validators                        // Custom validation attributes
             - Constants.cs                     // Service constants + Metrics nested class
-            - Service.cs                       // Core business logic
-            - Worker.cs                        // Background service lifecycle (optional)
-            - HealthCheck.cs                   // Health monitoring (optional)
+            - {ServiceName}Service.cs          // Core business logic
+            - {ServiceName}Worker.cs           // Background service lifecycle (optional)
+            - {ServiceName}HealthCheck.cs      // Health monitoring (optional)
 
           /Service2
             /...

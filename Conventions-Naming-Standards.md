@@ -82,10 +82,12 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
   /workflows                                // GitHub Actions workflows
     - ci.yml                                // CI/CD pipeline for continuous integration
     - checks.yml                            // CI/CD pipeline for running checks and tests
+
 /docs                                       // App-level documentation
   - README.md                               // Master index — pointers to sections below
-  - glossary.md                             // Business glossary — conceptual terms in plain language (e.g. "Active Customer" = "one with an order in last 90 days")
+  - business-glossary.md                    // Business glossary — conceptual terms in plain language (e.g. "Active Customer" = "one with an order in last 90 days")
   - data-dictionary.md                      // Technical data dictionary — schema metadata (columns, types, constraints, sources)
+  - tech-stack-overview.md                  // Technology inventory — frameworks, infrastructure, observability, integrations
 
   /adrs                                     // Architecture Decision Records — why we chose X over Y (immutable once accepted)
     - {yyyyMMddHHmm}-{slug}.md              // One decision per file (e.g. 202504141430-use-event-sourcing.md)
@@ -104,20 +106,23 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
     - {slug}.ipynb
 
   /runbooks                                 // App-wide operational procedures (deploy, backup, restore, etc.)
-    - {slug}.md
+    - {slug}.md                             // Living documents — no date prefix (updated as systems evolve)
   /sops                                     // Standard Operating Procedures — formalized org processes
     - {yyyyMMddHHmm}-{slug}.md
   /postmortems                              // Incident retrospectives — what broke, why, how we fixed it
     - {yyyyMMddHHmm}-{slug}.md
+  /test-cases                               // QA verification of acceptance criteria
+    - {slug}.md                             // Living documents — no date prefix (updated as features change)
 
   /tickets                                  // Per-ticket working artifacts and handoffs
-    /GITHUB-{N}                             // One folder per ticket (identifier from external tracker)
+    /GITHUB-{N}                             // One folder per ticket (identifier from external tracker, e.g. GITHUB-{N})
       - Handoff.md                          // REQUIRED — final handoff summary at ticket resolution
       - ...                                 // Freeform artifacts (.ps1, .sql, screenshots, investigation notes)
 
   /projects                                 // Per-project working artifacts and documentation
     /P{N}                                   // One folder per project (sequential internal ID: P1, P2, P3, ...)
       - BusinessCase.md                     // REQUIRED — initiates the project (scope, rationale, approval)
+      - BusinessCaseFinancialModel.md       // Optional — financial evaluation (OPEX/CAPEX, ROI, payback period)
       - Retrospective.md                    // End-of-project retrospective
       /StatusUpdates                        // Iterative status reports over the life of the project
         - {yyyyMMddHHmm}-{slug}.md

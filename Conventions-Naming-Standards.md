@@ -82,16 +82,46 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
   /workflows                                // GitHub Actions workflows
     - ci.yml                                // CI/CD pipeline for continuous integration
     - checks.yml                            // CI/CD pipeline for running checks and tests
-/docs
-  - README.md                               // Documentation for the project  
-  /diagrams
-    - Diagram1.puml                         // PlantUML diagram
-    - Diagram2.puml
-    - ...
-  /notebooks
-    - Notebook1.dib                         // Notebook for the project
-    - Notebook2.dib
-    - ...
+/docs                                       // App-level documentation
+  - README.md                               // Master index — pointers to sections below
+  - glossary.md                             // Business glossary — conceptual terms in plain language (e.g. "Active Customer" = "one with an order in last 90 days")
+  - data-dictionary.md                      // Technical data dictionary — schema metadata (columns, types, constraints, sources)
+
+  /adrs                                     // Architecture Decision Records — why we chose X over Y (immutable once accepted)
+    - {yyyyMMddHHmm}-{slug}.md              // One decision per file (e.g. 202504141430-use-event-sourcing.md)
+  /rfcs                                     // Request for Comments — proposals under discussion, may or may not be accepted
+    - {yyyyMMddHHmm}-{slug}.md
+  /designs                                  // Technical Design Documents — narrative explanation of how a feature/system works
+    - {yyyyMMddHHmm}-{slug}.md
+  /specs                                    // Machine-readable contract definitions — OpenAPI, GraphQL, JSON Schema, etc.
+    - {slug}.yaml
+    - {slug}.json
+  /diagrams                                 // System/architecture diagrams referenced by multiple docs
+    - {slug}.puml                           // PlantUML source
+    - {slug}.excalidraw                     // Excalidraw source
+    - {slug}.mermaid                        // Mermaid source
+  /notebooks                                // Jupyter notebooks for analysis or runnable examples
+    - {slug}.ipynb
+
+  /runbooks                                 // App-wide operational procedures (deploy, backup, restore, etc.)
+    - {slug}.md
+  /sops                                     // Standard Operating Procedures — formalized org processes
+    - {yyyyMMddHHmm}-{slug}.md
+  /postmortems                              // Incident retrospectives — what broke, why, how we fixed it
+    - {yyyyMMddHHmm}-{slug}.md
+
+  /tickets                                  // Per-ticket working artifacts and handoffs
+    /GITHUB-{N}                             // One folder per ticket (identifier from external tracker)
+      - Handoff.md                          // REQUIRED — final handoff summary at ticket resolution
+      - ...                                 // Freeform artifacts (.ps1, .sql, screenshots, investigation notes)
+
+  /projects                                 // Per-project working artifacts and documentation
+    /P{N}                                   // One folder per project (sequential internal ID: P1, P2, P3, ...)
+      - BusinessCase.md                     // REQUIRED — initiates the project (scope, rationale, approval)
+      - Retrospective.md                    // End-of-project retrospective
+      /StatusUpdates                        // Iterative status reports over the life of the project
+        - {yyyyMMddHHmm}-{slug}.md
+      - ...                                 // Freeform artifacts (.ps1, .sql, diagrams, deliverables)
 
 /tools
   /Kubernetes
@@ -231,9 +261,11 @@ Company.Solution.sln                        // Visual Studio solution file
       /Models                                  // Enums, value objects, shared DTOs
       /Requests
       /Responses
+    /Contracts                                 // App-wide internal interfaces for shared helpers
     /Exceptions                                // App-wide base exceptions
     /Extensions
       - StartupExtensions.cs                   // Registers all modules
+    /Internals                                 // App-wide shared helper implementations
     /Observability
       /Grafana                                 // Platform overview dashboard
         - dashboard.json
@@ -246,9 +278,15 @@ Company.Solution.sln                        // Visual Studio solution file
           /Models
           /Requests
           /Responses
+        /Contracts                             // Module-wide internal interfaces for shared helpers
+        /Docs                                  // Module-scoped documentation (optional)
+          /adrs                                // Module-specific architectural decisions
+          /rfcs                                // Module-specific proposals
+          /runbooks                            // Module-level operational procedures
         /Exceptions                            // Module-level base exceptions
         /Extensions
           - StartupExtensions.cs               // Registers all components in this module
+        /Internals                             // Module-wide shared helper implementations
         /Observability
           /Grafana                             // Module-level domain health dashboard
             - dashboard.json
@@ -261,9 +299,15 @@ Company.Solution.sln                        // Visual Studio solution file
             /Models
             /Requests
             /Responses
+          /Contracts                             // Component-wide internal interfaces for shared helpers
+          /Docs                                // Component-scoped documentation (optional)
+            /adrs                              // Component-specific architectural decisions
+            /rfcs                              // Component-specific proposals
+            /runbooks                          // Component-level operational procedures
           /Exceptions                          // Component-level base exceptions
           /Extensions
             - StartupExtensions.cs             // Registers all services in this component
+          /Internals                           // Component-wide shared helper implementations
           /Observability
             /Grafana                           // Component-level aggregated dashboard
               - dashboard.json
@@ -284,6 +328,10 @@ Company.Solution.sln                        // Visual Studio solution file
               - {ServiceName}Settings.cs
             /Contracts                         // Internal interfaces (DI/testing)
               - I{ServiceName}.cs              // Default: internal
+            /Docs                              // Service-scoped documentation (optional)
+              - README.md                      // Service overview
+              - runbook.md                     // Service-specific operational procedures
+              - test-plan.md                   // Service-specific test strategy
             /Exceptions                        // Service-specific exceptions
             /Extensions                        // DI registration, model extensions
               - StartupExtensions.cs

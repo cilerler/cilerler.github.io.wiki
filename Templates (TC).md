@@ -4,6 +4,34 @@
 
 ---
 
+## Timing & Lifecycle
+
+Test Cases run in two phases against the build.
+
+### Phase 1 — Draft (pre-implementation, build contract)
+
+- **Trigger:** Acceptance criteria are finalized; technical design and any RFC / Design Doc are available.
+- **Output:** This Test Cases document, populated with scenarios mapped 1:1 to every acceptance criterion plus anticipated edge cases and error paths.
+- **Audience:** Developer — uses the TCs as the build contract. Every TC must be satisfiable by the implementation.
+- **If a Test Plan exists for the release / project**, this TC document must align with the TP's scope, exit criteria, and approach. Add a link to the parent TP in **Document Metadata** below.
+
+### Phase 2 — Implement (post-implementation, verification)
+
+- **Trigger:** Developer implementation has passed code review.
+- **Output:** Executable unit / integration tests covering every TC from Phase 1, plus any new TCs surfaced during implementation.
+- **Updates during FAIL cycles:** This document and the executable tests are updated together when reviewer iterations occur.
+
+### Why this order
+
+Drafting Test Cases pre-implementation:
+- Surfaces missing or ambiguous acceptance criteria *while they are still cheap to fix*.
+- Gives the Developer an unambiguous "definition of done."
+- Prevents the Tester from backfilling cases to match what was built (confirmation bias).
+
+> See [Templates (TP)](../wiki/Templates-(TP)) for the higher-level Test Plan that may govern this set of Test Cases.
+
+---
+
 ## Document Metadata
 
 | Field | Value |

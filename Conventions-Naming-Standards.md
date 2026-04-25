@@ -64,6 +64,10 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
 <details>
 <summary>.NET Solution</summary>
 
+> **Attachments convention (`/docs/` only):** per-document supporting files (diagrams, screenshots, spreadsheets, raw data, recordings) live in a sibling `/attachments/{basename}/` folder, where `{basename}` is the document filename **without** `.md`. Exceptions are flagged inline in the tree:
+> - **Singletons** at `/docs/` root (`business-glossary.md`, `data-dictionary.md`, `tech-stack-overview.md`) — no `/attachments/`.
+> - **Non-markdown reference folders** (`/specs`, `/diagrams`, `/notebooks`) — no `/attachments/`; those files *are* the artifacts.
+
 ```
 /.vscode                                    // Visual Studio Code settings
   - settings.json                           // Workspace settings
@@ -85,48 +89,74 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
 
 /docs                                       // App-level documentation
   - README.md                               // Master index — pointers to sections below
-  - business-glossary.md                    // Business glossary — conceptual terms in plain language (e.g. "Active Customer" = "one with an order in last 90 days")
-  - data-dictionary.md                      // Technical data dictionary — schema metadata (columns, types, constraints, sources)
-  - tech-stack-overview.md                  // Technology inventory — frameworks, infrastructure, observability, integrations
+  - business-glossary.md                    // SINGLETON — no /attachments/ (promote to its own typed folder if support material is needed)
+  - data-dictionary.md                      // SINGLETON — no /attachments/
+  - tech-stack-overview.md                  // SINGLETON — no /attachments/
 
   /adrs                                     // Architecture Decision Records — why we chose X over Y (immutable once accepted)
     - {yyyyMMddHHmm}-{slug}.md              // One decision per file (e.g. 202504141430-use-event-sourcing.md)
+    /attachments
+      /{yyyyMMddHHmm}-{slug}                // Per-doc supporting files (diagrams, screenshots, data, recordings)
   /rfcs                                     // Request for Comments — proposals under discussion, may or may not be accepted
     - {yyyyMMddHHmm}-{slug}.md
+    /attachments
+      /{yyyyMMddHHmm}-{slug}
   /designs                                  // Technical Design Documents — narrative explanation of how a feature/system works
     - {yyyyMMddHHmm}-{slug}.md
-  /specs                                    // Machine-readable contract definitions — OpenAPI, GraphQL, JSON Schema, etc.
+    /attachments
+      /{yyyyMMddHHmm}-{slug}
+  /specs                                    // Machine-readable contract definitions — OpenAPI, GraphQL, JSON Schema, etc. (no /attachments/ — these ARE the artifacts)
     - {slug}.yaml
     - {slug}.json
-  /diagrams                                 // System/architecture diagrams referenced by multiple docs
+  /diagrams                                 // Shared system/architecture diagrams referenced by multiple docs (no /attachments/ — these ARE the artifacts)
     - {slug}.puml                           // PlantUML source
     - {slug}.excalidraw                     // Excalidraw source
     - {slug}.mermaid                        // Mermaid source
-  /notebooks                                // Jupyter notebooks for analysis or runnable examples
+  /notebooks                                // Jupyter notebooks for analysis or runnable examples (no /attachments/ — these ARE the artifacts)
     - {slug}.ipynb
 
   /runbooks                                 // App-wide operational procedures (deploy, backup, restore, etc.)
     - {slug}.md                             // Living documents — no date prefix (updated as systems evolve)
+    /attachments
+      /{slug}
   /sops                                     // Standard Operating Procedures — formalized org processes
     - {yyyyMMddHHmm}-{slug}.md
+    /attachments
+      /{yyyyMMddHHmm}-{slug}
   /postmortems                              // Incident retrospectives — what broke, why, how we fixed it
     - {yyyyMMddHHmm}-{slug}.md
+    /attachments
+      /{yyyyMMddHHmm}-{slug}
+  /test-plans                               // App / release-level test strategy (opt-in; required in regulated contexts)
+    - {yyyyMMddHHmm}-{slug}.md              // Use when scope is a release or initiative not tied to a P{N} project
+    /attachments
+      /{yyyyMMddHHmm}-{slug}
   /test-cases                               // QA verification of acceptance criteria
     - {slug}.md                             // Living documents — no date prefix (updated as features change)
+    /attachments
+      /{slug}
 
   /tickets                                  // Per-ticket working artifacts and handoffs
-    /GITHUB-{N}                             // One folder per ticket (identifier from external tracker, e.g. GITHUB-{N})
+    /GITHUB-{N}                             // Always a folder; one per ticket (identifier from external tracker, e.g. GITHUB-{N})
       - Handoff.md                          // REQUIRED — final handoff summary at ticket resolution
-      - ...                                 // Freeform artifacts (.ps1, .sql, screenshots, investigation notes)
+      /attachments
+        /Handoff                            // Subfolder name matches doc basename — holds scripts, screenshots, investigation notes, raw data, recordings
 
   /projects                                 // Per-project working artifacts and documentation
-    /P{N}                                   // One folder per project (sequential internal ID: P1, P2, P3, ...)
+    /P{N}                                   // Always a folder; one per project (sequential internal ID: P1, P2, P3, ...)
       - BusinessCase.md                     // REQUIRED — initiates the project (scope, rationale, approval)
       - BusinessCaseFinancialModel.md       // Optional — financial evaluation (OPEX/CAPEX, ROI, payback period)
       - Retrospective.md                    // End-of-project retrospective
+      - TestPlan.md                         // Optional — project-scoped test strategy (sits alongside BusinessCase)
       /StatusUpdates                        // Iterative status reports over the life of the project
         - {yyyyMMddHHmm}-{slug}.md
-      - ...                                 // Freeform artifacts (.ps1, .sql, diagrams, deliverables)
+        /attachments
+          /{yyyyMMddHHmm}-{slug}            // Per-update supporting files
+      /attachments
+        /BusinessCase                       // Each subfolder matches a doc basename in this folder
+        /BusinessCaseFinancialModel
+        /Retrospective
+        /TestPlan
 
 /tools
   /Kubernetes

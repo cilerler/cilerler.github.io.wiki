@@ -1,25 +1,71 @@
 ## Documentation Templates
 
-| Document Type                                                    | Focus                    | When to Use                                                        | Audience                     | Created By                       | Reviewed/Approved By              |
-| ---------------------------------------------------------------- | ------------------------ | ------------------------------------------------------------------ | ---------------------------- | -------------------------------- | --------------------------------- |
-| [Business Case](../wiki/Templates-(BC))                          | Justifying an initiative | To secure support, funding, or prioritization                      | Leadership, Product, Finance | PM, Product Lead, Architect      | Leadership, Finance, Stakeholders |
-| [Business Case Financial Model](../wiki/Templates-(BCFM))        | Financial justification  | To evaluate the financial impact of a project                      | Leadership, Finance          | PM, Product Lead                 | Leadership, Finance, Stakeholders |
-| [Business Glossary Definitions](../wiki/Templates-(BGD))         | Shared terminology       | To define key business and technical terms used across teams       | Entire organization          | Product, Data, or Domain Experts | Product Owners, Data Governance   |
-| [Data Dictionary Catalog](../wiki/Templates-(DDC))               | Data structure metadata  | To define schema, fields, data types, and data governance elements | Engineers, Analysts, DBAs    | Data Engineers, DBAs             | Data Governance, Tech Leads       |
-| [Tech Stack Overview](../wiki/Templates-(TSO))                   | System tech inventory    | To document current technologies                                   | Devs, ops, architects        | Engineer, Tech Lead              | New team members, Auditors        |
-| [Request for Comments](../wiki/Templates-(RFC))                  | Proposed change          | Before implementing big changes                                    | Whole engineering org        | Engineer, Tech Lead              | Peers, Tech Leads, Architects     |
-| [Architectural Decision Record](../wiki/Templates-(ADR))         | Architecture decisions   | When making or changing architecture                               | Devs, architects             | Tech Lead, Architect             | Architects, Senior Devs           |
-| [Tech Spec Design Doc](../wiki/Templates-(DD))                   | Implementation plan      | Before coding complex features                                     | Devs, PMs, architects        | Engineer, Tech Lead              | Dev Team, Product, QA             |
-| [Project Status Update](../wiki/Templates-(PSU))                 | Project progress         | Regular reporting to stakeholders                                  | Stakeholders, Project Team   | Project Manager                  | Project Sponsor, Leadership       |
-| [Project Retrospective](../wiki/Templates-(PR))                  | Project reflection       | At project end, to capture outcomes and lessons                    | Leadership, Project Team     | PM, Team Lead                    | Project Sponsor, Leadership       |
-| [Test Plan](../wiki/Templates-(TP))                              | Test strategy            | Cross-feature, release, or project-level test strategy; required in regulated contexts | QA, Devs, Product, Compliance | Test Lead, Senior Tester        | QA Lead, Product Owner, Engineering Lead |
-| [Test Cases](../wiki/Templates-(TC))                             | Test documentation       | To document and track test scenarios and quality assurance         | QA, Devs, Product            | QA Engineer, Developer           | QA Lead, Product Owner            |
-| [Run-book](../wiki/Templates-(RB))                               | Operational procedures   | For handling systems & failures                                    | SREs, on-call, ops           | SRE, DevOps, Service Owner       | Platform, On-call Engineers       |
-| [Standard Operating Procedure](../wiki/Templates-(SOP))          | Repetitive tasks         | For compliance and consistency                                     | Support, DevOps              | DevOps, SRE                      | Team Lead, Compliance             |
-| [Post Incident Review (aka Postmortem)](../wiki/Templates-(PIR)) | Incident analysis        | After failures                                                     | SREs, leadership             | On-call Engineer, SRE            | SRE Lead, Engineering Manager     |
-| [Technical Handover & Takeover](../wiki/Templates-(THT))         | Knowledge transfer       | When transferring ownership or onboarding new engineers            | Engineers, Maintainers       | Authoring Engineer               | Receiving Team Lead, Architect    |
-| [Brag Document](../wiki/Templates-(BD))                          | Self-assessment          | Before reviews or promo cycles                                     | Manager, self                | Individual Contributor           | Manager                           |
-| [Performance Improvement Plan](../wiki/Templates-(PIP))          | Performance correction   | When an employee's performance needs formal guidance               | Individual Contributor, HR   | Manager, HR                      | HR, Department Head               |
+> Templates group into lifecycle phases. The flow below is the *default* path — each project picks the subset that fits.
+
+## Lifecycle Phases
+
+### Phase 1 — Discovery / Inception
+
+GitHub issue (intake — not a template). Lives in the issue tracker, *not* the repo. Only graduates to a doc if it becomes a project.
+
+### Phase 2 — Justification & Approval
+
+- [Business Case](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/business-case.md) — scales with project size: light usage covers project-brief intake (problem + reasons + scope + risks); heavy usage adds full investment justification.
+- [Business Case Financial Model](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/business-case-financial-model.md) — produced only when financial analysis is material enough to warrant its own document.
+
+### Phase 3 — Knowledge Transfer (in)
+
+- [Handover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/handover.md) — same template used as **Takeover** by the receiving party.
+
+### Phase 4 — Decide & Design
+
+- [Request for Comments (RFC)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/request-for-comments.md) → [Architecture Decision Record (ADR)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/architecture-decision-record.md) → [Design Doc (aka Tech Spec)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/design-doc.md)
+
+RFC, ADR, and Design Doc are not strictly linear. ADRs can crystallize during RFC, during Design Doc work, or after-the-fact during Implementation when an emergent decision needs capture.
+
+### Phase 5 — Build Contract
+
+- [Test Plan](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/test-plan.md) — project-level, optional; runs **parallel to the Design Doc** because it depends on architecture choices to define environments and integration strategy. Required in regulated contexts (FDA, IEC 62304, ISO 13485, ISO 26262).
+- [Test Cases](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/test-cases.md) — per-feature, derived from the Planner's *acceptance criteria* (not from the Design Doc); drafted **pre-code** as the build contract. Can come before or after the DD depending on whether the design surfaces new edge cases.
+
+### Phase 6 — Implementation
+
+Code gated by Test Cases. No template.
+
+### Phase 7 — Operate
+
+- [Runbook](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/runbook.md) — living document for handling systems and failures.
+- [Standard Operating Procedure](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/standard-operating-procedure.md) — repeatable procedures for compliance and consistency.
+
+### Phase 8 — Report Progress
+
+- [Project Status Update](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/project-status-update.md) — recurring stakeholder reporting.
+
+### Phase 9 — Closure
+
+- [Handover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/handover.md) — same template as Phase 3, now used for outgoing transfer.
+- [Project Retrospective](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/retrospective.md) — outcomes and lessons captured at project end.
+
+### Phase 10 — Always-Living Reference
+
+These three docs are *never closed*, but their update triggers differ:
+
+- [Tech Stack Overview](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/tech-stack-overview.md) — updated when an ADR changes a tech choice (new framework, swapped database, new observability stack, etc.).
+- [Data Dictionary](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/data-dictionary.md) — updated on any schema change (new table, new field, type change, removal). No ADR required; a migration is enough.
+- [Business Glossary](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/business-glossary.md) — updated whenever new terminology enters the domain or an existing term's meaning shifts. No ADR or migration required.
+
+### Orthogonal Flow A — Incident (any time, system-lifetime)
+
+- [Post Incident Review (aka Postmortem)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/post-incident-review.md) — **system-lifetime**, not project-bound. Accumulates against the running system over its whole life; a project can close while PIRs continue.
+
+### Orthogonal Flow B — People / HR (separate flow, not in repo)
+
+- [Brag Document](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/brag-document.md) — personal artifact for performance reviews and promotion cycles.
+- [Performance Improvement Plan](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/performance-improvement-plan.md) — HR artifact for formal performance guidance.
+
+These do **not** live in the repo and do **not** participate in the project lifecycle.
+
+---
 
 ## Idea Napkin
 
@@ -79,7 +125,7 @@ The flow is: Idea -> User -> Business -> Experience -> Execution
 
 Each canvas answers a question that the next canvas assumes is already answered. Skip one and the downstream canvases have blind spots.
 
-
+---
 
 ## Tutorial Video Script Template
 
@@ -87,8 +133,11 @@ Use this template to script clear, structured tutorial videos with defined goals
 
 <sub>[![](../wiki/images/TechSmith-Tutorial_Video_Script_Template.png)](../wiki/images/TechSmith-Tutorial_Video_Script_Template.png)</sub>
 
+---
 
-## Proprietary Internal Software License Notice
+## License Templates
+
+### Proprietary Internal Software License Notice
 
 © MyCompany. All rights reserved.
 
@@ -105,7 +154,7 @@ By accessing, copying, or using the Software, you acknowledge and agree that:
 **DISCLAIMER OF WARRANTY:**
 THE SOFTWARE IS PROVIDED "AS IS," WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL MYCOMPANY BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY.
 
-## Proprietary Software License Notice
+### Proprietary Software License Notice
 
 © 2026 MyCompany All rights reserved.
 

@@ -123,7 +123,7 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
     - {yyyyMMddHHmm}-{slug}.md
     /attachments
       /{yyyyMMddHHmm}-{slug}
-  /postmortems                              // Incident retrospectives — what broke, why, how we fixed it
+  /pirs                                     // Post Incident Reviews — what broke, why, how we fixed it
     - {yyyyMMddHHmm}-{slug}.md
     /attachments
       /{yyyyMMddHHmm}-{slug}

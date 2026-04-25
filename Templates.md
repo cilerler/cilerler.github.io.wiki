@@ -15,7 +15,7 @@ GitHub issue (intake — not a template). Lives in the issue tracker, *not* the 
 
 ### Phase 3 — Knowledge Transfer (in)
 
-- [Handover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/handover.md) — same template used as **Takeover** by the receiving party.
+- [Takeover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/takeover-handover.md) — receiving party fills in this template when inheriting an existing system or project. Same template as Phase 9 Handover (different perspective).
 
 ### Phase 4 — Decide & Design
 
@@ -43,7 +43,7 @@ Code gated by Test Cases. No template.
 
 ### Phase 9 — Closure
 
-- [Handover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/handover.md) — same template as Phase 3, now used for outgoing transfer.
+- [Handover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/takeover-handover.md) — outgoing party fills in this template when transferring out ownership at project closure or role change. Same template as Phase 3 Takeover (different perspective).
 - [Project Retrospective](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/retrospective.md) — outcomes and lessons captured at project end.
 
 ### Phase 10 — Always-Living Reference
@@ -58,12 +58,15 @@ These three docs are *never closed*, but their update triggers differ:
 
 - [Post Incident Review (aka Postmortem)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/post-incident-review.md) — **system-lifetime**, not project-bound. Accumulates against the running system over its whole life; a project can close while PIRs continue.
 
-### Orthogonal Flow B — People / HR (separate flow, not in repo)
+### Orthogonal Flow B — People & Recruiting (not in repo)
 
+HR-adjacent docs. **None of these live in the repo** — they are personal or HR artifacts. Templates are linked below for use when needed.
+
+- [Role Brief](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/role-brief.md) — tech-team intake brief handed to HR / recruiting when opening a requisition. HR translates it into the public job posting (with compensation, benefits, EEO statement, application process).
 - [Brag Document](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/brag-document.md) — personal artifact for performance reviews and promotion cycles.
 - [Performance Improvement Plan](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/performance-improvement-plan.md) — HR artifact for formal performance guidance.
 
-These do **not** live in the repo and do **not** participate in the project lifecycle.
+None of these participate in the project lifecycle.
 
 ---
 

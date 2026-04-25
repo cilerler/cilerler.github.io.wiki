@@ -6,6 +6,14 @@ The DORA (DevOps Research and Assessment) framework identifies the capabilities 
 
 ---
 
+## DAMA-DMBOK
+
+The DAMA-DMBOK (Data Management Body of Knowledge, 2nd ed., DAMA International) is the industry reference for data governance — covering data architecture, modeling, master/reference data, data quality, metadata management, integration, and warehousing.
+
+[![DORA Core Model](https://dama.org/wp-content/uploads/sites/2326/2025/06/Figure-5-The-DAMA-Wheel-Dark-Option.png)](https://www.dama.org/cpages/body-of-knowledge)
+
+---
+
 ## Scrum Ceremonies & Realistic Available Developer Time
 
 A standard two-week sprint provides 80 working hours per developer. However, several fixed time commitments must be deducted to calculate realistic availability:

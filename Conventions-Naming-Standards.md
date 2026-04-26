@@ -115,6 +115,10 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
   /notebooks                                // Jupyter notebooks for analysis or runnable examples (no /attachments/ — these ARE the artifacts)
     - {slug}.ipynb
 
+  /architectures                            // Architecture overviews — Diátaxis "Explanation" docs describing how existing systems / modules / components / areas work
+    - {slug}.md                             // Living documents — no date prefix. Multiple per scope (e.g., system.md, auth-flow.md, billing-pricing-engine.md)
+    /attachments
+      /{slug}
   /runbooks                                 // App-wide operational procedures (deploy, backup, restore, etc.)
     - {slug}.md                             // Living documents — no date prefix (updated as systems evolve)
     /attachments

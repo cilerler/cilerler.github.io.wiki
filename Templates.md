@@ -51,6 +51,7 @@ Code gated by Test Cases. No template.
 These three docs are *never closed*, but their update triggers differ:
 
 - [Tech Stack Overview](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/tech-stack-overview.md) — updated when an ADR changes a tech choice (new framework, swapped database, new observability stack, etc.).
+- [Architecture Overview](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/architecture-overview.md) — updated when system behavior or structure shifts. The Diátaxis *Explanation* doc — describes how an existing system, module, component, or area works for someone with zero prior context. **Scope is flexible** — multiple per repo: one for the whole app, others for specific sub-systems or areas of complexity.
 - [Data Dictionary](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/data-dictionary.md) — updated on any schema change (new table, new field, type change, removal). No ADR required; a migration is enough.
 - [Business Glossary](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/business-glossary.md) — updated whenever new terminology enters the domain or an existing term's meaning shifts. No ADR or migration required.
 

@@ -14,6 +14,14 @@ The DAMA-DMBOK (Data Management Body of Knowledge, 2nd ed., DAMA International) 
 
 ---
 
+## Diátaxis
+
+Diátaxis is the documentation framework that classifies technical writing into four distinct quadrants by audience need: **Tutorial** (learning-oriented), **How-to** (task-oriented), **Reference** (information-oriented), and **Explanation** (understanding-oriented). Each quadrant has its own shape, audience, and writing style — and conflating them produces docs that serve no one well.
+
+[![Diátaxis Quadrants](https://diataxis.fr/_images/diataxis.png)](https://diataxis.fr/)
+
+---
+
 ## Scrum Ceremonies & Realistic Available Developer Time
 
 A standard two-week sprint provides 80 working hours per developer. However, several fixed time commitments must be deducted to calculate realistic availability:

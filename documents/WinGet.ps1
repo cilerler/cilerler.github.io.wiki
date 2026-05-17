@@ -21,6 +21,7 @@ winget install --exact --id CoreyButler.NVMforWindows;
 winget install --exact --id Microsoft.DotNet.Framework.DeveloperPack_4;
 winget install --exact --id Microsoft.DotNet.SDK.9;
 winget install --exact --id Microsoft.NuGet;
+winget install --exact --id Microsoft.Sqlcmd;
 winget install --exact --id TailwindLabs.TailwindCSS
 winget install --exact --id Python.Python.3.13;
 winget install --exact --id astral-sh.uv;

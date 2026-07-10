@@ -1,6 +1,8 @@
 # https://winget.run/
 winget install --exact --id Microsoft.PowerShell -s winget;
 winget install --exact --id Microsoft.WindowsTerminal;
+winget install --exact --id Microsoft.IntelligentTerminal;
+winget install --exact --id Microsoft.Coreutils;
 winget install --exact --id Git.Git;	# packageParameters="/WindowsTerminal";
 winget install --exact --id JanDeDobbeleer.OhMyPosh;
 winget install --exact --id Microsoft.PowerToys;
@@ -15,6 +17,7 @@ winget install --exact --id Graphviz.Graphviz;
 winget install --exact --id Microsoft.OpenJDK.21;
 winget install --exact --id GitHub.GitLFS;
 # winget install --exact --id GitHub.GitHubDesktop;
+winget install --exact --id GitHub.CopilotApp;
 winget install --exact --id GitHub.cli;
 winget install --exact --id CoreyButler.NVMforWindows;
 # winget install --exact --id OpenJS.NodeJS;
@@ -22,6 +25,7 @@ winget install --exact --id Microsoft.DotNet.Framework.DeveloperPack_4;
 winget install --exact --id Microsoft.DotNet.SDK.9;
 winget install --exact --id Microsoft.NuGet;
 winget install --exact --id Microsoft.Sqlcmd;
+winget install --exact --id Microsoft.winappcli;
 winget install --exact --id TailwindLabs.TailwindCSS
 winget install --exact --id Python.Python.3.13;
 winget install --exact --id astral-sh.uv;

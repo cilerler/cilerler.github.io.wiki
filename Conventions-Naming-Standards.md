@@ -64,7 +64,7 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
 <details>
 <summary>.NET Solution</summary>
 
-[`solution-structure`](https://github.com/cilerler/melis/blob/main/.github/skills/solution-structure/SKILL.md) skill.
+[`solution-structure`](https://github.com/cilerler/lillian/blob/main/.github/skills/solution-structure/SKILL.md) skill.
 
 </details>
 

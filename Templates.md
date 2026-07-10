@@ -10,23 +10,23 @@ GitHub issue (intake — not a template). Lives in the issue tracker, *not* the 
 
 ### Phase 2 — Justification & Approval
 
-- [Business Case](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/business-case.md) — scales with project size: light usage covers project-brief intake (problem + reasons + scope + risks); heavy usage adds full investment justification.
-- [Business Case Financial Model](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/business-case-financial-model.md) — produced only when financial analysis is material enough to warrant its own document.
+- [Business Case](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/business-case.md) — scales with project size: light usage covers project-brief intake (problem + reasons + scope + risks); heavy usage adds full investment justification.
+- [Business Case Financial Model](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/business-case-financial-model.md) — produced only when financial analysis is material enough to warrant its own document.
 
 ### Phase 3 — Knowledge Transfer (in)
 
-- [Takeover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/takeover-handover.md) — receiving party fills in this template when inheriting an existing system or project. Same template as Phase 9 Handover (different perspective).
+- [Takeover](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/takeover-handover.md) — receiving party fills in this template when inheriting an existing system or project. Same template as Phase 9 Handover (different perspective).
 
 ### Phase 4 — Decide & Design
 
-- [Request for Comments (RFC)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/request-for-comments.md) → [Architecture Decision Record (ADR)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/architecture-decision-record.md) → [Design Doc (aka Tech Spec)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/design-doc.md)
+- [Request for Comments (RFC)](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/request-for-comments.md) → [Architecture Decision Record (ADR)](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/architecture-decision-record.md) → [Design Doc (aka Tech Spec)](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/design-doc.md)
 
 RFC, ADR, and Design Doc are not strictly linear. ADRs can crystallize during RFC, during Design Doc work, or after-the-fact during Implementation when an emergent decision needs capture.
 
 ### Phase 5 — Build Contract
 
-- [Test Plan](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/test-plan.md) — project-level, optional; runs **parallel to the Design Doc** because it depends on architecture choices to define environments and integration strategy. Required in regulated contexts (FDA, IEC 62304, ISO 13485, ISO 26262).
-- [Test Cases](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/test-cases.md) — per-feature, derived from the Planner's *acceptance criteria* (not from the Design Doc); drafted **pre-code** as the build contract. Can come before or after the DD depending on whether the design surfaces new edge cases.
+- [Test Plan](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/test-plan.md) — project-level, optional; runs **parallel to the Design Doc** because it depends on architecture choices to define environments and integration strategy. Required in regulated contexts (FDA, IEC 62304, ISO 13485, ISO 26262).
+- [Test Cases](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/test-cases.md) — per-feature, derived from the Planner's *acceptance criteria* (not from the Design Doc); drafted **pre-code** as the build contract. Can come before or after the DD depending on whether the design surfaces new edge cases.
 
 ### Phase 6 — Implementation
 
@@ -34,38 +34,38 @@ Code gated by Test Cases. No template.
 
 ### Phase 7 — Operate
 
-- [Runbook](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/runbook.md) — living document for handling systems and failures.
-- [Standard Operating Procedure](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/standard-operating-procedure.md) — repeatable procedures for compliance and consistency.
+- [Runbook](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/runbook.md) — living document for handling systems and failures.
+- [Standard Operating Procedure](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/standard-operating-procedure.md) — repeatable procedures for compliance and consistency.
 
 ### Phase 8 — Report Progress
 
-- [Project Status Update](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/project-status-update.md) — recurring stakeholder reporting.
+- [Project Status Update](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/project-status-update.md) — recurring stakeholder reporting.
 
 ### Phase 9 — Closure
 
-- [Handover](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/takeover-handover.md) — outgoing party fills in this template when transferring out ownership at project closure or role change. Same template as Phase 3 Takeover (different perspective).
-- [Project Retrospective](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/retrospective.md) — outcomes and lessons captured at project end.
+- [Handover](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/takeover-handover.md) — outgoing party fills in this template when transferring out ownership at project closure or role change. Same template as Phase 3 Takeover (different perspective).
+- [Project Retrospective](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/retrospective.md) — outcomes and lessons captured at project end.
 
 ### Phase 10 — Always-Living Reference
 
 These three docs are *never closed*, but their update triggers differ:
 
-- [Tech Stack Overview](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/tech-stack-overview.md) — updated when an ADR changes a tech choice (new framework, swapped database, new observability stack, etc.).
-- [Architecture Overview](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/architecture-overview.md) — updated when system behavior or structure shifts. The Diátaxis *Explanation* doc — describes how an existing system, module, component, or area works for someone with zero prior context. **Scope is flexible** — multiple per repo: one for the whole app, others for specific sub-systems or areas of complexity.
-- [Data Dictionary](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/data-dictionary.md) — updated on any schema change (new table, new field, type change, removal). No ADR required; a migration is enough.
-- [Business Glossary](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/business-glossary.md) — updated whenever new terminology enters the domain or an existing term's meaning shifts. No ADR or migration required.
+- [Tech Stack Overview](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/tech-stack-overview.md) — updated when an ADR changes a tech choice (new framework, swapped database, new observability stack, etc.).
+- [Architecture Overview](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/architecture-overview.md) — updated when system behavior or structure shifts. The Diátaxis *Explanation* doc — describes how an existing system, module, component, or area works for someone with zero prior context. **Scope is flexible** — multiple per repo: one for the whole app, others for specific sub-systems or areas of complexity.
+- [Data Dictionary](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/data-dictionary.md) — updated on any schema change (new table, new field, type change, removal). No ADR required; a migration is enough.
+- [Business Glossary](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/business-glossary.md) — updated whenever new terminology enters the domain or an existing term's meaning shifts. No ADR or migration required.
 
 ### Orthogonal Flow A — Incident (any time, system-lifetime)
 
-- [Post Incident Review (aka Postmortem)](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/post-incident-review.md) — **system-lifetime**, not project-bound. Accumulates against the running system over its whole life; a project can close while PIRs continue.
+- [Post Incident Review (aka Postmortem)](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/post-incident-review.md) — **system-lifetime**, not project-bound. Accumulates against the running system over its whole life; a project can close while PIRs continue.
 
 ### Orthogonal Flow B — People & Recruiting (not in repo)
 
 HR-adjacent docs. **None of these live in the repo** — they are personal or HR artifacts. Templates are linked below for use when needed.
 
-- [Role Brief](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/role-brief.md) — tech-team intake brief handed to HR / recruiting when opening a requisition. HR translates it into the public job posting (with compensation, benefits, EEO statement, application process).
-- [Brag Document](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/brag-document.md) — personal artifact for performance reviews and promotion cycles.
-- [Performance Improvement Plan](https://github.com/cilerler/melis/blob/main/.github/skills/documentation-generator/templates/performance-improvement-plan.md) — HR artifact for formal performance guidance.
+- [Role Brief](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/role-brief.md) — tech-team intake brief handed to HR / recruiting when opening a requisition. HR translates it into the public job posting (with compensation, benefits, EEO statement, application process).
+- [Brag Document](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/brag-document.md) — personal artifact for performance reviews and promotion cycles.
+- [Performance Improvement Plan](https://github.com/cilerler/lillian/blob/main/.github/skills/documentation-generator/templates/performance-improvement-plan.md) — HR artifact for formal performance guidance.
 
 None of these participate in the project lifecycle.
 

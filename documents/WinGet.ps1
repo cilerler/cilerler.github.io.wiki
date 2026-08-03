@@ -63,7 +63,7 @@ winget install --exact --id Meta.Oculus;
 # winget install --exact --id Mozilla.Firefox;
 # winget install --exact --id TimKosse.FileZilla.Client;
 # winget install --exact --id Curl.Curl;
-# winget install --exact --id stedolan.jq;
+# winget install --exact --id jqlang.jq;
 # winget install --exact --id MikeFarah.yq;
 # winget install --exact --id Hashicorp.Vault;
 # winget install --exact --id Hashicorp.Terraform;

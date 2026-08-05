@@ -11,22 +11,28 @@ winget install --exact --id Google.Chrome;
 winget install --exact --id Google.Drive;
 # winget install --exact --id 7zip.7zip;
 winget install --exact --id ScooterSoftware.BeyondCompare.5;
-winget install --exact --id TechSmith.Snagit.2025;
+winget install --exact --id TechSmith.Snagit.2026;
 winget install --exact --id TechSmith.Camtasia;
 winget install --exact --id Graphviz.Graphviz;
 winget install --exact --id Microsoft.OpenJDK.21;
 winget install --exact --id GitHub.GitLFS;
 # winget install --exact --id GitHub.GitHubDesktop;
-winget install --exact --id GitHub.CopilotApp;
 winget install --exact --id GitHub.cli;
+winget install --exact --id GitHub.Copilot;
+winget install --exact --id GitHub.CopilotApp;
+winget install --exact --id OpenAI.Codex;
+winget install --exact --id 9PLM9XGG6VKS --source msstore
+winget install --exact --id Anthropic.Claude;
+winget install --exact --id Anthropic.ClaudeCode;
+winget install --exact --id xAI.GrokBuild; # unofficial winget package, official way is `irm https://x.ai/cli/install.ps1 | iex;`
 winget install --exact --id CoreyButler.NVMforWindows;
 # winget install --exact --id OpenJS.NodeJS;
 winget install --exact --id Microsoft.DotNet.Framework.DeveloperPack_4;
-winget install --exact --id Microsoft.DotNet.SDK.9;
+winget install --exact --id Microsoft.DotNet.SDK.10;
 winget install --exact --id Microsoft.NuGet;
 winget install --exact --id Microsoft.Sqlcmd;
 winget install --exact --id Microsoft.winappcli;
-winget install --exact --id TailwindLabs.TailwindCSS
+winget install --exact --id TailwindLabs.TailwindCSS;
 winget install --exact --id Python.Python.3.13;
 winget install --exact --id astral-sh.uv;
 # winget install --exact --id Microsoft.OpenSSH.Preview;

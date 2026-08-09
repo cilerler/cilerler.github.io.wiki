@@ -1,6 +1,6 @@
 ## Index
 
-- [[Software Developer's Ethos]]
+- [[[Software Developer's Ethos]]](https://cengiz.ilerler.info/notes/development/software-developers-ethos/?utm_source=github&utm_medium=social&utm_content=wiki)
 - [[Process Methodology]]
 - [[Project Management]]
 - [[Development Guidelines]]

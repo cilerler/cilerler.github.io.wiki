@@ -57,6 +57,12 @@ Given the project name `Company.Project.Descriptor.csproj`, here are the recomme
 **e2e**
 : Automated end-to-end tests covering critical product workflows across frontend and backend components.
 
+**site-www**
+: Primary marketing website, public homepage, and brand landing pages.
+
+**site-<subdomain>**
+: Satellite public website or standalone marketing property (e.g., site-blog).
+
 
 ## Opinionated Folder Structures
 

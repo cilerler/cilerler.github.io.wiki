@@ -507,13 +507,14 @@ MyCompany/
 | hr@                            | Internal HR matters, hiring coordination            | Internal                   |
 | incident@                      | Thread for active incident response                 | Internal                   |
 | info@                          | General inquiries                                   | Public / External          |
+| integrations@                  | API vendor accounts, technical SDK notices          | Third-party Platforms      |
 | legal@                         | Legal notices or compliance questions               | Legal entities             |
 | management@                    | Executive or leadership team communication          | Internal                   |
 | marketing@                     | Campaigns, branding, outreach coordination          | Internal                   |
 | newsletter@ / updates@         | Marketing blasts or product release notes           | Subscribers                |
 | no-reply@                      | Outgoing-only automated notifications               | External (one-way)         |
-| notices@                       | System notifications, alerts                        | Internal                   |?
-| notifications@                 | General notifications, alerts                       | Internal                   |?
+| notices@                       | System notifications, alerts                        | Internal                   |
+| notifications@                 | General notifications, alerts                       | Internal                   |
 | onboarding@ / newhires@        | New-hire onboarding workflows                       | Internal                   |
 | ops@                           | DevOps, infrastructure, deployment coordination     | Internal                   |
 | partners@                      | Business partnerships and B2B outreach              | External / Partners        |
@@ -523,6 +524,7 @@ MyCompany/
 | purchasing@ / procurement@     | Orders, supplier quotes, PO approvals               | Finance / Ops              |
 | sales@                         | Sales questions, demos, lead generation             | Prospects / Clients        |
 | security@                      | Vulnerability reports, security alerts              | External or Internal       |
+| subscriptions@                 | External SaaS signups, shared portal logins         | Third-party Platforms      |
 | support@                       | Customer support                                    | Clients / Customers        |
 | webmaster@                     | Website problems, broken links, SSL errors          | Public                     |
 

@@ -12,7 +12,6 @@
 - [[Career Development]]
 - [[Startup Business]]
 - [[Stack & Toolbelt]]
-- [[Resources]]
 - [[DevBox Setup]]
 - [[Applied Software Basics]]
 - [Tech-Stack](https://cengiz.dev/#stack-h?utm_source=github&utm_medium=social&utm_content=wiki)

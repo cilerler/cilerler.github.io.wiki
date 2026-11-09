@@ -1,6 +1,9 @@
 ## Index
 
+- [[Home]]
 - [Software Developer's Ethos](https://cengiz.ilerler.info/notes/development/software-developers-ethos/?utm_source=github&utm_medium=social&utm_content=wiki)
+- [Tech-Stack](https://cengiz.dev/#stack-h?utm_source=github&utm_medium=social&utm_content=wiki)
+---
 - [[Process Methodology]]
 - [[Project Management]]
 - [[Development Guidelines]]
@@ -14,5 +17,3 @@
 - [[Stack & Toolbelt]]
 - [[DevBox Setup]]
 - [[Applied Software Basics]]
-- [Tech-Stack](https://cengiz.dev/#stack-h?utm_source=github&utm_medium=social&utm_content=wiki)
-- [[Home]]
